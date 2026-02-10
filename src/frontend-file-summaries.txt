@@ -1,0 +1,14 @@
+{
+  "frontend/src/App.tsx": "Main application component that handles authentication flow, profile setup, and routing between landing page, customer dashboard, and admin dashboard based on user role.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for all backend operations with proper OrderStatus type handling from the backend interface.",
+  "frontend/src/components/Header.tsx": "Application header with branding, admin badge display, and authentication controls (login/logout button).",
+  "frontend/src/components/Footer.tsx": "Simple footer component with copyright notice and caffeine.ai attribution link.",
+  "frontend/src/components/ProfileSetupModal.tsx": "Modal form for first-time users to set up their profile with contact information and delivery address.",
+  "frontend/src/pages/LandingPage.tsx": "Marketing landing page with hero section, features, services showcase, and call-to-action for unauthenticated users.",
+  "frontend/src/pages/CustomerDashboard.tsx": "Customer dashboard with tabbed interface for viewing orders and creating new orders.",
+  "frontend/src/pages/AdminDashboard.tsx": "Admin dashboard with overview statistics using OrderStatus enum for filtering, service initialization, and comprehensive order management interface.",
+  "frontend/src/components/NewOrderForm.tsx": "Comprehensive order creation form with service selection, quantity input, scheduling, and address management.",
+  "frontend/src/components/OrdersList.tsx": "Customer-facing order list component displaying all user orders with status badges using OrderStatus enum values correctly.",
+  "frontend/src/components/AdminOrdersList.tsx": "Admin order management component with filtering, search, and status update capabilities using OrderStatus enum values directly instead of discriminated unions.",
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring a purple-themed design for both light and dark modes."
+}
